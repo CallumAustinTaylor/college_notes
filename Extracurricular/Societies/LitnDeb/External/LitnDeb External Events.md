@@ -1,7 +1,0 @@
-[[Social Debates Events]]
-[[PolSoc Collaborative Debates]]
-[[Interdepartmental Debate]]
-[[Galway Open Inter-Varsity Debate]]
-[[UGMUN for Universities]]
-[[General Inter-Varsity Events]]
-![[External Event Timeline.canvas|External Event Timeline]]

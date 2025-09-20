@@ -1,1 +1,0 @@
-[[Nationalism Holds No Merit]]

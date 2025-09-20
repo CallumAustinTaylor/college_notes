@@ -1,2 +1,0 @@
-[[MUN]]
-[[Model WHO]]
