@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"9885675a58458daa","x":-120,"y":-440,"width":250,"height":60,"type":"text","text":"Regulatory Mechanisms"},
+		{"id":"714975dab4e46418","x":-370,"y":-240,"width":250,"height":60,"type":"text","text":"Origin: Private"},
+		{"id":"62cf68528264a27d","x":130,"y":-240,"width":250,"height":60,"type":"text","text":"Origin: Public"},
+		{"id":"3af632ebf7bbd923","x":-120,"y":-20,"width":250,"height":60,"type":"text","text":"Quasai-legal"},
+		{"id":"bb80d14bf9f41dc4","x":-620,"y":-20,"width":250,"height":60,"type":"text","text":"Legal"},
+		{"id":"9b09e5a0a8214026","x":380,"y":-20,"width":250,"height":60,"type":"text","text":"Legal"},
+		{"id":"a30d63e9cd83c665","x":-120,"y":240,"width":250,"height":100,"type":"text","text":"Codes of practice;\nCirculars;\nAdministrative rules"},
+		{"id":"34b45faa0369bbb7","x":-620,"y":240,"width":250,"height":60,"type":"text","text":"Contracts;\nTrusts."},
+		{"id":"e38b97b4ce48df89","x":255,"y":240,"width":250,"height":100,"type":"text","text":"Acts to Ammend The Constitution;\nPublic, General Acts;\nPrivate Acts."},
+		{"id":"44f39e89a38dd688","x":505,"y":240,"width":250,"height":100,"type":"text","text":"Orders, Rules, Regulations, Bye-Laws, Schemes"},
+		{"id":"018a94d63f43969b","x":255,"y":120,"width":250,"height":60,"type":"text","text":"Primary Legislation"},
+		{"id":"99cd9d9cbc298d9a","x":505,"y":120,"width":250,"height":60,"type":"text","text":"Delgated Legislation"}
+	],
+	"edges":[
+		{"id":"13666f24c88acbfb","fromNode":"9885675a58458daa","fromSide":"bottom","toNode":"714975dab4e46418","toSide":"top"},
+		{"id":"9d681345f7c065fe","fromNode":"9885675a58458daa","fromSide":"bottom","toNode":"62cf68528264a27d","toSide":"top"},
+		{"id":"dc686af359e28e1b","fromNode":"62cf68528264a27d","fromSide":"bottom","toNode":"9b09e5a0a8214026","toSide":"top"},
+		{"id":"2d1d67c607a367b9","fromNode":"62cf68528264a27d","fromSide":"bottom","toNode":"3af632ebf7bbd923","toSide":"top"},
+		{"id":"a557cb17c508dcec","fromNode":"3af632ebf7bbd923","fromSide":"bottom","toNode":"a30d63e9cd83c665","toSide":"top"},
+		{"id":"7f060dc135bb2190","fromNode":"714975dab4e46418","fromSide":"bottom","toNode":"bb80d14bf9f41dc4","toSide":"top"},
+		{"id":"fecd1758d26a7a1c","fromNode":"714975dab4e46418","fromSide":"bottom","toNode":"3af632ebf7bbd923","toSide":"top"},
+		{"id":"37c122e18774c1ea","fromNode":"bb80d14bf9f41dc4","fromSide":"bottom","toNode":"34b45faa0369bbb7","toSide":"top"},
+		{"id":"6eca830cf801f4fc","fromNode":"9b09e5a0a8214026","fromSide":"bottom","toNode":"018a94d63f43969b","toSide":"top"},
+		{"id":"53f59aa77b43b3d9","fromNode":"018a94d63f43969b","fromSide":"bottom","toNode":"e38b97b4ce48df89","toSide":"top"},
+		{"id":"9591053ef4702454","fromNode":"9b09e5a0a8214026","fromSide":"bottom","toNode":"99cd9d9cbc298d9a","toSide":"top"},
+		{"id":"68b4b517b42a8611","fromNode":"99cd9d9cbc298d9a","fromSide":"bottom","toNode":"44f39e89a38dd688","toSide":"top"}
+	]
+}

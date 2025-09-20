@@ -1,0 +1,23 @@
+# What to Study
+Total of 16 Q
+- Anarchism
+	- All imposed order illegetimate.
+	- Not chaos: Individuals manage their own affairs voluntarily.
+	- The State is corrupt and corrupting moral autonomy. 
+	- Utopian (optimism / reject Hobbes)
+	- Collectivist (Proudhon)
+	- Individualist
+- Multiculturalism
+	- Liberal response to diversity: toleration.
+	- Politics of recognition (positive endoresement of cultural differences so as to overcome group marginalisation) (person)
+	- Alternative to liberalism?
+	- Identity politics (conteract cultural steriotypes that marginalise gorups.)
+	- Minority rights: e.g. right to not be offended. 
+- Feminism
+	- Patriarchy (unequal power relations)
+	- Redefining the political (the personal is political)
+	- Gender & sex
+	- Equality or difference?
+	- Liberal feminism (equal moral worth of men and women.)
+	- Radical feminism (gender difference important in its self)
+	- Third wave feminism (post-modernism & depoliticization)

@@ -1,0 +1,37 @@
+{
+	"nodes":[
+		{"id":"d9e148e9834eca01","type":"text","text":"[[Galway Open Inter-Varsity Debate]]","x":430,"y":-140,"width":250,"height":60,"color":"5"},
+		{"id":"da75c87b015a15dd","type":"text","text":"[[Social Debates Events]]","x":680,"y":-30,"width":250,"height":60,"color":"4"},
+		{"id":"174aa61902ed77cb","type":"text","text":"[[Social Debates Events]]","x":180,"y":-30,"width":250,"height":60,"color":"4"},
+		{"id":"9421b9088ae50e81","type":"text","text":"Freshers Week [[Social Debates Events]] 2nd of Sep - 5th","x":-140,"y":-45,"width":250,"height":90,"color":"4"},
+		{"id":"72a561b8886aa490","type":"text","text":"[[Interdepartmental Debate]]","x":930,"y":-140,"width":250,"height":60,"color":"5"},
+		{"id":"f953fd2c76073039","type":"text","text":"Final [[Social Debates Events]]","x":1180,"y":-30,"width":250,"height":60,"color":"4"},
+		{"id":"8b70d5d22d0bc375","type":"text","text":"Study Week 1st December\n","x":1560,"y":-80,"width":250,"height":80},
+		{"id":"44201ae8ea3377ed","type":"text","text":"[[UGMUN for Universities]]?","x":1780,"y":300,"width":250,"height":60,"color":"1"},
+		{"id":"ee73b113c160384d","type":"text","text":"[[General Inter-Varsity Events]]","x":1430,"y":240,"width":250,"height":60,"color":"5"},
+		{"id":"d8579e22a0866d1a","type":"text","text":"[[General Inter-Varsity Events]]","x":430,"y":240,"width":250,"height":60,"color":"5"},
+		{"id":"16d19b881540ed00","type":"text","text":"[[Social Debates Events]]","x":680,"y":350,"width":250,"height":60,"color":"4"},
+		{"id":"ef5814203762f922","type":"text","text":"[[PolSoc Collaborative Debates]]","x":930,"y":240,"width":250,"height":60,"color":"5"},
+		{"id":"16ccf1273667e6a7","type":"text","text":"[[Social Debates Events]]","x":1180,"y":350,"width":250,"height":60,"color":"4"},
+		{"id":"b3a3e8dd7937a14a","type":"text","text":"[[Social Debates Events]]","x":180,"y":350,"width":250,"height":60,"color":"4"},
+		{"id":"e507c3355672eaf9","type":"text","text":"Start of Teaching 12 Jan","x":-140,"y":270,"width":250,"height":60},
+		{"id":"f7d0e0ed3130ae33","type":"text","text":"<mark style=\"background: #FF5582A6;\">SEMESTER TWO</mark>","x":680,"y":120,"width":250,"height":60,"color":"2"},
+		{"id":"47e845c003529ac6","type":"text","text":"<mark style=\"background: #FF5582A6;\">SEMESTER ONE</mark>","x":680,"y":-280,"width":250,"height":60,"color":"2"}
+	],
+	"edges":[
+		{"id":"d7a7fdd41bd519ed","fromNode":"9421b9088ae50e81","fromSide":"right","toNode":"174aa61902ed77cb","toSide":"left"},
+		{"id":"5eb1fc2e7437f383","fromNode":"d9e148e9834eca01","fromSide":"right","toNode":"72a561b8886aa490","toSide":"left"},
+		{"id":"33095fd00e72f3a5","fromNode":"174aa61902ed77cb","fromSide":"right","toNode":"da75c87b015a15dd","toSide":"left"},
+		{"id":"90889d0ade370007","fromNode":"da75c87b015a15dd","fromSide":"right","toNode":"f953fd2c76073039","toSide":"left"},
+		{"id":"b8f09214f39444b5","fromNode":"72a561b8886aa490","fromSide":"right","toNode":"8b70d5d22d0bc375","toSide":"left"},
+		{"id":"8323dbf534fc865a","fromNode":"f953fd2c76073039","fromSide":"right","toNode":"8b70d5d22d0bc375","toSide":"left"},
+		{"id":"5a62d0726066e3d3","fromNode":"b3a3e8dd7937a14a","fromSide":"right","toNode":"16d19b881540ed00","toSide":"left"},
+		{"id":"edb0c82f6519826d","fromNode":"ee73b113c160384d","fromSide":"right","toNode":"44201ae8ea3377ed","toSide":"left"},
+		{"id":"f92a4c6dc118b864","fromNode":"ef5814203762f922","fromSide":"right","toNode":"ee73b113c160384d","toSide":"left"},
+		{"id":"553b09b2c38a1db5","fromNode":"d8579e22a0866d1a","fromSide":"right","toNode":"ef5814203762f922","toSide":"left"},
+		{"id":"6a635bfbfa0cb6b2","fromNode":"16d19b881540ed00","fromSide":"right","toNode":"16ccf1273667e6a7","toSide":"left"},
+		{"id":"b6d12c4cb56ccea5","fromNode":"e507c3355672eaf9","fromSide":"right","toNode":"d8579e22a0866d1a","toSide":"left"},
+		{"id":"456bdf9ae6ecedbe","fromNode":"e507c3355672eaf9","fromSide":"right","toNode":"b3a3e8dd7937a14a","toSide":"left"},
+		{"id":"636a8df14bcbbb02","fromNode":"16ccf1273667e6a7","fromSide":"right","toNode":"44201ae8ea3377ed","toSide":"left"}
+	]
+}

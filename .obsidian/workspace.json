@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "341125d0e472d4a4",
+    "type": "split",
+    "children": [
+      {
+        "id": "493c09dda52523ff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "75046bf961917e5f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Law/Contract Law/Intro to Contract Law.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Intro to Contract Law"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "407b948d8dda59c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "606f16332bf6e5a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "25d3fae8c49a37c3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b9b93bd48b7c288d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2770afc82092f677",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4eb852c14ec1e936",
+    "type": "split",
+    "children": [
+      {
+        "id": "cf1f8325acc744a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6536ac322815bd54",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c3929eb72eafd480",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a1fd3a754aaa9922",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "294020dbb1f98c56",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "75046bf961917e5f",
+  "lastOpenFiles": [
+    "Law/Contract Law/First Lecture.md",
+    "Law/Contract Law/Intro to Contract Law.md",
+    "Law/Contract Law",
+    "Government/Politics/European Politics/European Politics Lecture 1.md",
+    "Government/Politics/European Politics/Intro to European Politics.md",
+    "Government/Politics/European Politics/SP2122 European Politics2pager 2025.pdf",
+    "Government/Politics/European Politics",
+    "Extracurricular/Gym/05.08.25.md",
+    "Extracurricular/Gym/20.08.25.md",
+    "Law/Law.md",
+    "Law/Legal Skills/Legal Skills.md",
+    "Extracurricular/Gym/20.07.25.md",
+    "Extracurricular/Gym/16.07.25.md",
+    "Extracurricular/Gym/28.6.25.md",
+    "Extracurricular/Gym/25.06.25.md",
+    "Extracurricular/MWHO.md",
+    "Extracurricular/Gym/11.06.26.md",
+    "Extracurricular/Gym/08.06.25.md",
+    "Extracurricular/Gym/03.06.25.md",
+    "Extracurricular/Gym/28.05.24.md",
+    "Extracurricular/Societies/LitnDeb/Social Cultural/Meeting 26.05.25.md",
+    "Extracurricular/Societies/LitnDeb/Social Cultural",
+    "Extracurricular/Gym/15.05.2025.md",
+    "Extracurricular/Gym/13.05.2025.md",
+    "Extracurricular/Extracurricular Activities.md",
+    "Extracurricular/CÉIM/CÉIM.md",
+    "Extracurricular/CÉIM/In-Person Training Dates.md",
+    "Extracurricular/CÉIM",
+    "Extracurricular/Writing/This Journal Belongs to Felix Hoffman/This Journal Belongs to Felix Hoffmann.md",
+    "Extracurricular/Writing/This Journal Belongs to Felix Hoffman/This Journal Notes.md",
+    "Extracurricular/Gym/11.05.2025.md",
+    "Extracurricular/Writing/Spigot",
+    "Politics/Introduction to Politics/Img Bin",
+    "Law/Legal Skills/Legal Skills Assignment",
+    "Politics/Introduction to Politics",
+    "Law/Introduction to Law/Img Bin",
+    "Government/Politics/Practising Politics/Assignments/Second Assignment/Untitled.canvas",
+    "Government/Politics/Intro to Government/Ollie's Flashcards/WhatsApp Image 2025-04-11 at 14.03.29 Edited.png",
+    "Government/Politics/Intro to Government/Ollie's Flashcards/WhatsApp Image 2025-04-11 at 14.03.28 Edited.png",
+    "Government/Politics/Intro to Government/Ollie's Flashcards/WhatsApp Image 2025-04-11 at 14.00.29 Edited.png",
+    "Government/Politics/Intro to Government/Ollie's Flashcards/WhatsApp Image 2025-04-11 at 14.03.20 Edited.png",
+    "Government/Politics/Intro to Government/Ollie's Flashcards/WhatsApp Image 2025-04-11 at 14.03.29 Edited 2.png",
+    "Government/Economics/Skills for Economics I/Img Bin/Pasted image 20241125195257.png",
+    "Government/Economics/Skills for Economics I/Img Bin/Pasted image 20241125200257.png",
+    "Government/Economics/Skills for Economics I/Img Bin/Pasted image 20241125201345.png",
+    "Government/Economics/Macroeconomics/Img Bin/Screenshot From 2025-01-16 15-38-07.png",
+    "Government/Economics/Skills for Economics I/Img Bin/Pasted image 20241125200514.png",
+    "Government/Law/Introduction to Law/Img Bin/Regulatory Mechanisms.canvas",
+    "Extracurricular/Societies/LitnDeb/External/External Event Timeline.canvas"
+  ]
+}
